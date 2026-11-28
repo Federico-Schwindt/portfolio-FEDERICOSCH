@@ -12,10 +12,10 @@ const { about, tools } = data(lang)
 const L = (p: string) => url(lp(lang, p))
 const C = {
   en: { title: 'About Federico Schwindt: Designer, Developer & Marketer', desc: 'Federico Schwindt designs, builds and grows websites and brands for small businesses worldwide. 5.0 rating on 13 Freelancer projects, +551% best result.',
-    h1: ['Designer,', 'developer,', 'marketer.'], lead: 'I am Federico. I work end-to-end: strategy, art direction, code, and the campaigns that bring people in.', alt: 'Federico Schwindt with arms crossed',
+    h1: ['Designer,', 'developer,', 'marketer.'], lead: 'I am Federico. I work end-to-end: strategy, art direction, code, and the campaigns that bring people in.', alt: 'Federico Schwindt in a black jacket, taking a call on a red rotary phone',
     deskAlt: 'Federico Schwindt working at a laptop, in black and white', craft: ['Craft', 'meets numbers.'], seeWork: 'See the work', range: ['Full', 'range.'], next: ['Your site', 'next?'], cta: 'Start a project' },
   es: { title: 'Sobre Federico Schwindt: diseñador, desarrollador y marketer', desc: 'Federico Schwindt diseña, construye y hace crecer sitios y marcas para pequeñas empresas de todo el mundo. 5.0 en 13 proyectos de Freelancer y +551% como mejor resultado.',
-    h1: ['Diseñador,', 'desarrollador,', 'marketer.'], lead: 'Soy Federico. Trabajo de punta a punta: estrategia, dirección de arte, código y las campañas que traen gente.', alt: 'Federico Schwindt de brazos cruzados',
+    h1: ['Diseñador,', 'desarrollador,', 'marketer.'], lead: 'Soy Federico. Trabajo de punta a punta: estrategia, dirección de arte, código y las campañas que traen gente.', alt: 'Federico Schwindt con saco negro, atendiendo un teléfono rojo de disco',
     deskAlt: 'Federico Schwindt trabajando en una laptop, en blanco y negro', craft: ['Oficio', 'con números.'], seeWork: 'Ver los trabajos', range: ['Todo el', 'rango.'], next: ['¿Tu sitio', 'es el próximo?'], cta: 'Empezar un proyecto' },
 }[lang]
 ---
@@ -30,7 +30,7 @@ const C = {
         </h1>
         <p class="lead" data-reveal>{C.lead}</p>
       </div>
-      <img class="ah__me" src={url('/img/hero-arms.webp')} alt={C.alt} width="1030" height="1400" fetchpriority="high" />
+      <img class="ah__me" src={url('/img/federico-phone.webp')} alt={C.alt} width="1031" height="1400" fetchpriority="high" />
     </div>
   </header>
 

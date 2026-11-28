@@ -351,7 +351,7 @@
 /* about: a portrait placed like a frame */
 .kbs__desk { grid-template-columns: 1.15fr 0.85fr; align-items: center; }
 .kbs__pic { position: relative; margin: 0; }
-.kbs__pic img { width: 100%; height: auto; aspect-ratio: 1031 / 1400; object-fit: cover; background: var(--main); }
+.kbs__pic img { width: 100%; height: auto; aspect-ratio: 1031 / 1400; object-fit: cover; background: #fff1e0; }
 .kbs__pic figcaption { display: flex; justify-content: space-between; margin-top: 0.5rem; font-size: 0.6rem; opacity: 0.7; }
 @media (max-width: 860px) { .kbs__desk { grid-template-columns: 1fr; } }
 

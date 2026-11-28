@@ -263,6 +263,69 @@ export const projects: Project[] = [
     images: ['case/uds3d-1.jpg', 'case/uds3d-2.jpg', 'case/uds3d-3.jpg', 'case/uds3d-4.jpg'],
   },
   {
+    slug: 'cardanic-concept-store',
+    kinds: ['E-commerce', '3D', 'Motion'],
+    title: 'Cardanic',
+    year: '2026',
+    cover: 'work/cardanic.jpg',
+    video: 'media/cardanic.mp4',
+    url: 'https://federico-schwindt.github.io/Cardanic.pl/',
+    featured: true,
+    concept: true,
+    stack: ['Astro', 'Preact', 'Tailwind CSS', 'Three.js', 'Hono API', 'Neon Postgres', 'Blender (Cycles)'],
+    images: ['case/cardanic-1.jpg', 'case/cardanic-2.jpg', 'case/cardanic-3.jpg', 'case/cardanic-4.jpg'],
+    client: 'Cardanic · Poland',
+    category: 'Performance driveshaft store with a 3D configurator',
+    tags: 'E-commerce, 3D configurator, Product film',
+    summary:
+      'A concept store built as a proposal for Cardanic, a Polish workshop that makes reinforced driveshafts for 1000HP+ cars. It has a 30-part catalog, a configurator that draws your shaft in 3D while you set it up, a simulated checkout with order tracking, and a hero film rendered in Blender. Orders and payments are simulated.',
+    role: ['UX & UI design', 'Front-end & API', '3D configurator', 'Blender film & renders'],
+    stats: [
+      { value: '30', label: 'Parts in the catalog: shafts, centre supports, components and services' },
+      { value: '4', label: 'Steps in the configurator, with live price and lead time' },
+      { value: '7.5 s', label: 'Hero film rendered in Blender, 180 frames' },
+      { value: '100', label: 'Lighthouse accessibility on home, shop, product and configurator' },
+    ],
+    challenge:
+      'Cardanic sells through Instagram and messages. A custom driveshaft needs measurements, a joint series and a power target, and getting those right by chat takes many messages and leaves room for a wrong cut.',
+    solution:
+      'The store finds parts by car or by original part number, and the configurator walks through vehicle, measurements, hardware and review. The shaft is drawn in 3D as each choice is made, with the price, the lead time and an engineering check that flags a shaft too long or too thin for the engine speed. Behind it there is a real API and database for accounts, orders, tracking and an admin panel.',
+    result:
+      'A working demo the workshop can click through end to end: pick a car, configure a shaft, check out and track the order. It is a proposal, so there are no sales figures; payments are simulated and the site is hidden from search engines.',
+    features: [
+      {
+        title: 'A hero film instead of a stock photo',
+        text: 'A BMW M3 fades to an x-ray of its driveline and the camera lands on the driveshaft, spinning. The scene was built and rendered in Blender, and the shaft in it is the same model the configurator uses.',
+        image: 'case/cardanic-film.jpg',
+        stat: '7.5 s · 180 frames',
+      },
+      {
+        title: 'Configure a shaft and watch it being built',
+        text: 'Four steps: your car and power target, the measurements, the hardware, and a review. The 3D model updates with every choice, and the price and lead time stay on screen the whole time.',
+        image: 'case/cardanic-config.jpg',
+        stat: '4 steps · live price',
+      },
+      {
+        title: 'Parts modelled like the real ones',
+        text: 'U-joints, flanges, CV joints, welds, balance plates and Cardanic’s own orange centre bearing support were modelled as CAD parts, so a close-up looks like the piece that arrives in the box.',
+        image: 'case/cardanic-parts.jpg',
+        stat: 'CAD-modelled parts',
+      },
+      {
+        title: 'A catalog you can search like a parts counter',
+        text: 'Thirty parts in four groups, found by make and model or by original part number, priced in euros or zloty, with the lead time on every card.',
+        image: 'case/cardanic-catalog.jpg',
+        stat: '30 parts · EUR and PLN',
+      },
+      {
+        title: 'Order tracking without an account',
+        text: 'The buyer enters the order number and email and sees each stage of the build. The workshop updates it from an admin panel, where it can also publish catalog changes.',
+        image: 'case/cardanic-track.jpg',
+        stat: 'Accounts, orders, admin',
+      },
+    ],
+  },
+  {
     slug: 'stefania-nails-studio',
     kinds: ['Website'],
     title: 'Stefania Nails Studio',

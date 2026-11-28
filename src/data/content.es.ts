@@ -212,6 +212,69 @@ export const projects: Project[] = [
     images: ['case/uds3d-1.jpg', 'case/uds3d-2.jpg', 'case/uds3d-3.jpg', 'case/uds3d-4.jpg'],
   },
   {
+    slug: 'cardanic-concept-store',
+    kinds: ['E-commerce', '3D', 'Motion'],
+    title: 'Cardanic',
+    year: '2026',
+    cover: 'work/cardanic.jpg',
+    video: 'media/cardanic.mp4',
+    url: 'https://federico-schwindt.github.io/Cardanic.pl/',
+    featured: true,
+    concept: true,
+    stack: ['Astro', 'Preact', 'Tailwind CSS', 'Three.js', 'Hono API', 'Neon Postgres', 'Blender (Cycles)'],
+    images: ['case/cardanic-1.jpg', 'case/cardanic-2.jpg', 'case/cardanic-3.jpg', 'case/cardanic-4.jpg'],
+    client: 'Cardanic · Polonia',
+    category: 'Tienda de cardanes de alto rendimiento con configurador 3D',
+    tags: 'E-commerce, Configurador 3D, Film de producto',
+    summary:
+      'Una tienda concepto hecha como propuesta para Cardanic, un taller polaco que fabrica cardanes reforzados para autos de más de 1000 HP. Tiene un catálogo de 30 piezas, un configurador que dibuja tu cardán en 3D mientras lo armas, una compra simulada con seguimiento del pedido y un film de portada renderizado en Blender. Los pedidos y los pagos son simulados.',
+    role: ['Diseño UX y UI', 'Front-end y API', 'Configurador 3D', 'Film y renders en Blender'],
+    stats: [
+      { value: '30', label: 'Piezas en el catálogo: cardanes, soportes centrales, componentes y servicios' },
+      { value: '4', label: 'Pasos en el configurador, con precio y plazo en vivo' },
+      { value: '7,5 s', label: 'Film de portada renderizado en Blender, 180 cuadros' },
+      { value: '100', label: 'Accesibilidad en Lighthouse en home, tienda, producto y configurador' },
+    ],
+    challenge:
+      'Cardanic vende por Instagram y por mensajes. Un cardán a medida necesita medidas, una serie de cruceta y una potencia objetivo, y acordar todo eso por chat lleva muchos mensajes y deja lugar para un corte equivocado.',
+    solution:
+      'La tienda encuentra piezas por auto o por número de pieza original, y el configurador avanza por vehículo, medidas, componentes y revisión. El cardán se dibuja en 3D con cada elección, junto al precio, el plazo y un control de ingeniería que avisa si el cardán queda muy largo o muy fino para las revoluciones del motor. Detrás hay una API y una base de datos reales para cuentas, pedidos, seguimiento y un panel de administración.',
+    result:
+      'Una demo que el taller puede recorrer de punta a punta: elegir un auto, configurar un cardán, comprar y seguir el pedido. Es una propuesta, así que no hay cifras de ventas; los pagos son simulados y el sitio está oculto para los buscadores.',
+    features: [
+      {
+        title: 'Un film de portada en lugar de una foto de stock',
+        text: 'Un BMW M3 se vuelve una radiografía de su transmisión y la cámara termina sobre el cardán, girando. La escena se armó y se renderizó en Blender, y el cardán es el mismo modelo que usa el configurador.',
+        image: 'case/cardanic-film.jpg',
+        stat: '7,5 s · 180 cuadros',
+      },
+      {
+        title: 'Configura un cardán y míralo armarse',
+        text: 'Cuatro pasos: tu auto y la potencia objetivo, las medidas, los componentes y una revisión. El modelo 3D cambia con cada elección, y el precio y el plazo quedan siempre a la vista.',
+        image: 'case/cardanic-config.jpg',
+        stat: '4 pasos · precio en vivo',
+      },
+      {
+        title: 'Piezas modeladas como las reales',
+        text: 'Crucetas, bridas, juntas homocinéticas, soldaduras, contrapesos de balanceo y el soporte central naranja de Cardanic se modelaron como piezas CAD, así un primer plano se ve como la pieza que llega en la caja.',
+        image: 'case/cardanic-parts.jpg',
+        stat: 'Piezas modeladas en CAD',
+      },
+      {
+        title: 'Un catálogo que se busca como en un mostrador de repuestos',
+        text: 'Treinta piezas en cuatro grupos, que se encuentran por marca y modelo o por número de pieza original, con precio en euros o en zlotys y el plazo en cada tarjeta.',
+        image: 'case/cardanic-catalog.jpg',
+        stat: '30 piezas · EUR y PLN',
+      },
+      {
+        title: 'Seguimiento del pedido sin crear una cuenta',
+        text: 'El comprador ingresa el número de pedido y su email y ve cada etapa de la fabricación. El taller la actualiza desde un panel de administración, donde también publica los cambios del catálogo.',
+        image: 'case/cardanic-track.jpg',
+        stat: 'Cuentas, pedidos y panel',
+      },
+    ],
+  },
+  {
     slug: 'stefania-nails-studio',
     kinds: ['Website'],
     title: 'Stefania Nails Studio',
